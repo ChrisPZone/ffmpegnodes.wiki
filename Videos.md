@@ -16,7 +16,7 @@
 - [07:50 - Preview Nodes](https://www.youtube.com/watch?v=OUsLbxPx7SM&t=470s)
 - [12:38 - Outro](https://www.youtube.com/watch?v=OUsLbxPx7SM&t=758s)
 
-3. Update 2 - Undo, Command Parser, HDR10+, Selector Nodes, Batch Jobs -> https://youtu.be/mkgMfF44m_A
+3. Update 2 - Undo, Command Parser, HDR10+, Selector Nodes, Batch Jobs -> https://youtu.be/mkgMfF44m_A (2026-12-05)
 - [0:00 Intro](https://www.youtube.com/watch?v=mkgMfF44m_A&t=0s)
 - [0:12 Press P to add preview node](https://www.youtube.com/watch?v=mkgMfF44m_A&t=12s)
 - [0:40 Drag-and-drop from palette](https://www.youtube.com/watch?v=mkgMfF44m_A&t=40s)
