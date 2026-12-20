@@ -1,3 +1,33 @@
-Welcome to the ffmpegnodes wiki!
+## Videos
 
-Select a page ➡️
+1. ffmpegnodes - A first look -> https://youtu.be/nrHFWq0qnh4 (2026-11-23)
+- [00:00 Intro](https://www.youtube.com/watch?v=nrHFWq0qnh4&t=0s)
+- [00:15 Wizard](https://www.youtube.com/watch?v=nrHFWq0qnh4&t=15s)
+- [01:47 What is ffmpeg and ffmpegnodes?](https://www.youtube.com/watch?v=nrHFWq0qnh4&t=107s)
+- [03:00 UI & Workspace Overview](https://www.youtube.com/watch?v=nrHFWq0qnh4&t=180s)
+- [12:00 Build a node tree from scratch](https://www.youtube.com/watch?v=nrHFWq0qnh4&t=720s)
+- [18:30 Running jobs](https://www.youtube.com/watch?v=nrHFWq0qnh4&t=1110s)
+- [21:28 Where can I get it?](https://www.youtube.com/watch?v=nrHFWq0qnh4&t=1288s)
+
+2. Update 1 - Preview nodes, image sequences, disable outputs -> https://youtu.be/OUsLbxPx7SM (2026-11-28)
+- [00:00 - Intro](https://www.youtube.com/watch?v=OUsLbxPx7SM&t=0s)
+- [00:20 - Input Image Sequence](https://www.youtube.com/watch?v=OUsLbxPx7SM&t=20s)
+- [02:07 - Image Sequence Output](https://www.youtube.com/watch?v=OUsLbxPx7SM&t=127s)
+- [05:30 - Disable Output Nodes](https://www.youtube.com/watch?v=OUsLbxPx7SM&t=330s)
+- [07:50 - Preview Nodes](https://www.youtube.com/watch?v=OUsLbxPx7SM&t=470s)
+- [12:38 - Outro](https://www.youtube.com/watch?v=OUsLbxPx7SM&t=758s)
+
+3. Update 2 - Undo, Command Parser, HDR10+, Selector Nodes, Batch Jobs -> https://youtu.be/mkgMfF44m_A (2026-12-05)
+- [0:00 Intro](https://www.youtube.com/watch?v=mkgMfF44m_A&t=0s)
+- [0:12 Press P to add preview node](https://www.youtube.com/watch?v=mkgMfF44m_A&t=12s)
+- [0:40 Drag-and-drop from palette](https://www.youtube.com/watch?v=mkgMfF44m_A&t=40s)
+- [1:14 Highlighting modified values in inspector](https://www.youtube.com/watch?v=mkgMfF44m_A&t=74s)
+- [2:39 Undo & redo](https://www.youtube.com/watch?v=mkgMfF44m_A&t=159s)
+- [3:34 Copy for AI](https://www.youtube.com/watch?v=mkgMfF44m_A&t=214s)
+- [5:46 Command parser](https://www.youtube.com/watch?v=mkgMfF44m_A&t=346s)
+- [9:02 HDR10+ node](https://www.youtube.com/watch?v=mkgMfF44m_A&t=542s)
+- [14:03 Selector nodes](https://www.youtube.com/watch?v=mkgMfF44m_A&t=843s)
+- [20:07 Wizard changes](https://www.youtube.com/watch?v=mkgMfF44m_A&t=1207s)
+- [20:57 Automatic output file names](https://www.youtube.com/watch?v=mkgMfF44m_A&t=1257s)
+- [22:41 Batch jobs](https://www.youtube.com/watch?v=mkgMfF44m_A&t=1361s)
+- [25:34 Where can I get this?](https://www.youtube.com/watch?v=mkgMfF44m_A&t=1534s)
